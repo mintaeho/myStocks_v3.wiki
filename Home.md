@@ -16,6 +16,11 @@ Welcome to the myStocks_v2 wiki!
 ※ 전자정부프레임웍 기반에 MyBatis, JSP에 익숙해져 있는 스킬을 레벨업 하기 위해 스프링부트 기반에 JPA를 적용한 App을 개발하고 설계를 문서화한다.<br/>
 ※ View단은 JSP에서 벗어나 SPA 구현을 위해 Vue와 Angular를 적용. myStocks_v1은 JSP, myStocks_v2는 Vue, myStocks_v3는 Angular로 개발한다.<br/>
 
+# 스펙
+Angular V13 (13.2.6)
+SpringBoot 2.4.3
+
+
 # 설계
 
 ※ myStocks_v2의 설계 문서 참조

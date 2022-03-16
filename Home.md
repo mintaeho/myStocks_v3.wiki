@@ -17,7 +17,7 @@ Welcome to the myStocks_v2 wiki!
 ※ View단은 JSP에서 벗어나 SPA 구현을 위해 Vue와 Angular를 적용. myStocks_v1은 JSP, myStocks_v2는 Vue, myStocks_v3는 Angular로 개발한다.<br/>
 
 # 스펙
-Angular V13 (13.2.6)
+Angular V13 (13.2.6)<br/>
 SpringBoot 2.4.3
 
 

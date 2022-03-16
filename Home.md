@@ -21,4 +21,4 @@ Welcome to the myStocks_v2 wiki!
 ※ myStocks_v2의 설계 문서 참조
 ※ front-end를 Vue에서 Angular로 전환함으로 ng-bootstrap를 적용해서 화면단 구현 후 back-end와 연계 구현
 
-1. 화면
+1. [화면구현](https://github.com/mintaeho/myStocks_v3/wiki/%ED%99%94%EB%A9%B4-%EA%B5%AC%ED%98%84)
